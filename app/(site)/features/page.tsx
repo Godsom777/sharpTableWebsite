@@ -8,7 +8,7 @@ import {
   IconSplit,
   IconUsers,
 } from '@/components/apple/Icons';
-import { Reveal } from '@/components/apple/StoryVisuals';
+import { SpatialReveal, Tilt3D } from '@/components/apple/SpatialStage';
 
 export const metadata: Metadata = {
   title: 'Features | SharpTable Restaurant Operating System',
@@ -20,48 +20,45 @@ const MORE = [
   {
     icon: <IconEye size={20} />,
     t: 'Audit log',
-    d: 'Every void, discount and price edit recorded with staff name, table and exact time.',
+    d: 'Every void, discount, and price edit logged with staff name and time.',
   },
   {
     icon: <IconMessage size={20} />,
     t: 'WhatsApp ordering',
-    d: 'Guests order on WhatsApp and pay before the ticket ever reaches your kitchen.',
+    d: 'Guests order on WhatsApp and pay before tickets reach the kitchen.',
   },
   {
     icon: <IconUsers size={20} />,
     t: 'Named staff roles',
-    d: 'Every worker signs in under their own name and sees only what their role needs.',
+    d: 'Individual logins with permissions tailored to every role.',
   },
   {
     icon: <IconBox size={20} />,
-    t: 'Inventory tracking',
-    d: 'Track recipe availability and stock levels cleanly with low-stock alerts.',
+    t: 'Live inventory',
+    d: 'Recipe availability and low-stock alerts updated as dishes sell.',
   },
   {
     icon: <IconSplit size={20} />,
     t: 'Split bills',
-    d: 'Friends at one table can each pick their own dishes and pay their share.',
+    d: 'Guests at one table pick their own items and pay their share.',
   },
   {
     icon: <IconBranch size={20} />,
     t: 'Every branch',
-    d: 'Sales, voids and discounts across all locations, with instant alerts.',
+    d: 'Monitor sales, voids, and discounts across all locations live.',
   },
 ];
 
 export default function FeaturesPage() {
   return (
     <>
-      <section className="tile hero-band">
+      <section className="tile pb saas-sub-hero">
         <div className="head">
-          <h1>From table to kitchen to close</h1>
-          <p className="sub">
-            Guests scan, order and pay at the table. Every tool your restaurant needs comes on
-            every plan.
-          </p>
+          <h1>Table to kitchen to close.</h1>
+          <p className="sub">Every tool included on every plan.</p>
           <Cta
             href={DEMO_URL}
-            label="Book a demo"
+            label="Book a 15-minute demo"
             more="See pricing"
             moreHref="/pricing"
             text="Chat on WhatsApp"
@@ -69,96 +66,98 @@ export default function FeaturesPage() {
           />
         </div>
         <div className="art dev">
-          <Phone src="/app-shots/diner-menu.png" alt="SharpTable QR menu on a phone" priority />
+          <Tilt3D maxTilt={7} glare={false}>
+            <Phone src="/app-shots/diner-menu.png" alt="SharpTable QR menu on a phone" priority />
+          </Tilt3D>
         </div>
         <Demo />
       </section>
 
-      <section className="tile pb">
-        <Reveal>
+      <section className="tile pale pb">
+        <SpatialReveal>
           <div className="head">
-            <h2>Nothing unpaid gets cooked</h2>
-            <p className="sub">
-              Paid orders appear live by table number, with drinks separated cleanly from the main
-              kitchen queue.
-            </p>
+            <h2>Nothing unpaid gets cooked.</h2>
+            <p className="sub">Paid tickets queue live by table with drinks separated cleanly.</p>
           </div>
-        </Reveal>
+        </SpatialReveal>
         <div className="art dev">
           <figure>
-            <Screen
-              kind="tablet"
-              src="/app-shots/kitchen.webp"
-              alt="SharpTable kitchen display with paid orders queued by table"
-            />
+            <Tilt3D maxTilt={5} glare={false} className="st-3d-full">
+              <Screen
+                kind="tablet"
+                src="/app-shots/kitchen.webp"
+                alt="SharpTable kitchen display with paid orders queued by table"
+              />
+            </Tilt3D>
             <Cap>Every order, in order</Cap>
           </figure>
         </div>
       </section>
 
-      <section className="tile pale pb">
-        <Reveal>
+      <section className="tile pb">
+        <SpatialReveal>
           <div className="head dash-h">
-            <h2>Your floor, stock, and sales live</h2>
-            <p className="sub">
-              Update dishes and stock counts in seconds, review Cash, POS, Transfer and Card
-              totals, and track every void across every branch.
-            </p>
+            <h2>Stock and sales, live.</h2>
+            <p className="sub">Update menus in seconds and close every payment method in one minute.</p>
           </div>
-        </Reveal>
+        </SpatialReveal>
         <div className="art dev">
           <div className="dash">
             <figure>
-              <Screen
-                kind="laptop"
-                src="/app-shots/dashboard.webp"
-                mobileSrc="/app-shots/dashboard-390.webp"
-                alt="SharpTable owner dashboard menu manager with stock levels"
-              />
+              <Tilt3D maxTilt={4} glare={false} className="st-3d-full">
+                <Screen
+                  kind="laptop"
+                  src="/app-shots/dashboard.webp"
+                  mobileSrc="/app-shots/dashboard-390.webp"
+                  alt="SharpTable owner dashboard menu manager with stock levels"
+                />
+              </Tilt3D>
               <Cap>Menu and stock, live</Cap>
             </figure>
             <figure>
-              <Card
-                src="/app-shots/history.webp"
-                alt="SharpTable sales history with daily totals by payment type"
-              />
+              <Tilt3D maxTilt={5} className="st-3d-full">
+                <Card
+                  src="/app-shots/history.webp"
+                  alt="SharpTable sales history with daily totals by payment type"
+                />
+              </Tilt3D>
               <Cap>End-of-day totals by payment type</Cap>
             </figure>
           </div>
         </div>
       </section>
 
-      <section className="tile pb">
-        <Reveal>
+      <section className="tile pale pb">
+        <SpatialReveal>
           <div className="head">
-            <h2>More tools built in</h2>
+            <h2>Everything built in.</h2>
           </div>
-        </Reveal>
+        </SpatialReveal>
         <div className="wrap">
           <div className="grid c3">
             {MORE.map((m, idx) => (
-              <Reveal key={m.t} delay={idx * 0.06}>
-                <div className="card" style={{ height: '100%' }}>
-                  <div className="ic">{m.icon}</div>
-                  <h3>{m.t}</h3>
-                  <p>{m.d}</p>
-                </div>
-              </Reveal>
+              <SpatialReveal key={m.t} delay={idx * 0.05}>
+                <Tilt3D maxTilt={5} className="saas-pillar-tilt">
+                  <div className="card saas-pillar-card">
+                    <div className="ic">{m.icon}</div>
+                    <h3>{m.t}</h3>
+                    <p>{m.d}</p>
+                  </div>
+                </Tilt3D>
+              </SpatialReveal>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="tile navy pb">
-        <Reveal>
+      <section className="tile pb saas-prefoot">
+        <SpatialReveal>
           <div className="head">
-            <h2>Every feature on every plan</h2>
-            <p className="sub">
-              Start with one branch at ₦50,000/month and grow at your own pace.
-            </p>
-            <Cta href={DEMO_URL} label="Book a demo" more="See pricing" moreHref="/pricing" />
+            <h2>Every feature on every plan.</h2>
+            <p className="sub">From ₦50,000 a month per branch.</p>
+            <Cta href={DEMO_URL} label="Book a 15-minute demo" more="See pricing" moreHref="/pricing" />
           </div>
-        </Reveal>
+        </SpatialReveal>
       </section>
     </>
   );

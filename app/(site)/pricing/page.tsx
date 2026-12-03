@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Faq } from '@/components/apple/Faq';
 import { IncludedList, PlanCards } from '@/components/apple/PlanCards';
-import { Reveal } from '@/components/apple/StoryVisuals';
+import { SpatialReveal } from '@/components/apple/SpatialStage';
 
 export const metadata: Metadata = {
   title: 'Pricing | SharpTable Restaurant & Hotel Operating System',
@@ -31,18 +31,18 @@ const FAQS = [
 export default function PricingPage() {
   return (
     <>
-      <section className="tile hero-band pb">
+      <section className="tile pb saas-sub-hero">
         <div className="head">
-          <h1>Simple branch pricing</h1>
+          <h1>Simple branch pricing.</h1>
           <p className="sub">Pick by branches. Every plan includes every feature.</p>
         </div>
         <PlanCards />
       </section>
 
-      <section className="tile pb">
-        <Reveal>
+      <section className="tile pale pb">
+        <SpatialReveal>
           <div className="head">
-            <h2>Included in every plan</h2>
+            <h2>Included in every plan.</h2>
           </div>
           <div className="wrap" style={{ maxWidth: 760 }}>
             <IncludedList />
@@ -50,18 +50,16 @@ export default function PricingPage() {
           <p className="muted" style={{ marginTop: 28, fontSize: 15 }}>
             Coming soon: listing in the SharpTable customer app.
           </p>
-        </Reveal>
+        </SpatialReveal>
       </section>
 
-      <section className="tile navy pb">
-        <Reveal>
+      <section className="tile pb">
+        <SpatialReveal>
           <div className="head">
-            <h2>Pricing for hotels</h2>
+            <h2>Pricing for hotels.</h2>
             <p className="sub">₦3,000 per room per month, minimum ₦75,000.</p>
-            <p style={{ marginTop: 14, fontSize: 17, lineHeight: '25px', opacity: 0.82 }}>
-              Your restaurant, bar and other on-property outlets are included, plus the hotel tools.
-              <br />
-              Example: 40 rooms = ₦120,000/month.
+            <p className="muted" style={{ marginTop: 12, fontSize: 16 }}>
+              On-property outlets and hotel tools included. Example: 40 rooms = ₦120,000/month.
             </p>
             <div className="links">
               <a className="pill o" href="mailto:info@sharptable.com.ng">
@@ -69,15 +67,15 @@ export default function PricingPage() {
               </a>
             </div>
           </div>
-        </Reveal>
+        </SpatialReveal>
       </section>
 
       <section className="tile pale pb">
-        <Reveal>
+        <SpatialReveal>
           <div className="head">
-            <h2>Common questions</h2>
+            <h2>Common questions.</h2>
           </div>
-        </Reveal>
+        </SpatialReveal>
         <Faq items={FAQS} />
         <p className="muted" style={{ marginTop: 32, fontSize: 15 }}>
           No setup fees. Cancel anytime. All prices in naira.

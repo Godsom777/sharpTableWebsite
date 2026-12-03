@@ -56,8 +56,7 @@ export function Foot() {
               SharpTable
             </Link>
             <p>
-              The operating system for Nigerian hospitality. Built in Lagos so every order is paid
-              for and every branch stays clear.
+              Hospitality operating system built in Lagos. Every order paid, every branch clear.
             </p>
             <div className="ft-socials" aria-label="SharpTable social media">
               <div className="ft-social-icons">
