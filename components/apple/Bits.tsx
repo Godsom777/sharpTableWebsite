@@ -90,6 +90,9 @@ export function Hero({
   );
 }
 
+export const PLAY_MANAGER = 'https://play.google.com/store/apps/details?id=com.godsom.sharptable.manager';
+export const PLAY_CUSTOMER = 'https://play.google.com/store/apps/details?id=com.sharptable.app';
+
 // TODO(Okoro): DEMO_URL — replace with Calendly/booking link once confirmed.
 export const DEMO_URL = '/pricing';
 export const WA_URL =

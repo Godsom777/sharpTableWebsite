@@ -23,7 +23,7 @@ const PLANS: { name: string; description: string; monthly: number; yearly: numbe
 export const INCLUDED = [
   'QR ordering and digital menus',
   'Live kitchen display',
-  'Admin app: sales, voids and discounts across every branch, with alerts',
+  'Manager app: sales, voids and discounts across every branch, with alerts',
   'Audit log: every void, discount and price edit, with staff name, table and time',
   'WhatsApp ordering, paid orders straight to the kitchen',
   'Staff roles and permissions',

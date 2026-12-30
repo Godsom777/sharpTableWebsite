@@ -4711,3 +4711,60 @@ body:has(.ap) {
     animation: none !important;
   }
 }
+
+/* App showcase bands */
+.ap .app-band {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.ap .app-copy ul {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 0;
+  display: grid;
+  gap: 10px;
+  color: var(--ink);
+}
+.ap .app-note {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.ap .app-figure {
+  margin: 0;
+  width: min(72vw, 300px);
+  flex: none;
+}
+.ap .app-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+  box-shadow: var(--shadow-card-hover);
+}
+@media (min-width: 820px) {
+  .ap .app-band {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 72px;
+    text-align: left;
+  }
+  .ap .app-band.reverse {
+    flex-direction: row-reverse;
+  }
+  .ap .app-copy .sub {
+    margin-inline: 0;
+  }
+  .ap .app-copy .links {
+    justify-content: flex-start;
+  }
+}
+@media (min-width: 960px) {
+  .ap .ft .cols {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

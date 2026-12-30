@@ -10,7 +10,7 @@ const cols = [
   { name: 'MyQR', logo: '/compare/myqr.png' },
   { name: 'SambaPOS', logo: '/compare/sambapos.png' },
 ];
-const price = ['₦50,000/mo', '₦4,000/mo', '₦7,199/mo', '₦10,999/mo', 'Free*', '$339 once*'];
+const price = ['From ₦50,000/mo', '₦4,000/mo', '₦7,199/mo', '₦10,999/mo', 'Free*', '$339 once*'];
 const rows: [string, V[]][] = [
   ['Manager mobile app', ['y', 'n', 'n', 'n', 'n', 'n']],
   ['WhatsApp ordering bot', ['y', 'p', 'n', 'p', 'p', 'n']],

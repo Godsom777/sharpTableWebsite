@@ -154,7 +154,7 @@ export default function FeaturesPage() {
         <SpatialReveal>
           <div className="head">
             <h2>Every feature on every plan.</h2>
-            <p className="sub">From ₦50,000 a month per branch.</p>
+            <p className="sub">Restaurants from ₦50,000 a month. Hotels priced per room.</p>
             <Cta href={DEMO_URL} label="Book a 15-minute demo" more="See pricing" moreHref="/pricing" />
           </div>
         </SpatialReveal>

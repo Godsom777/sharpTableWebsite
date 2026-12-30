@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Cta, DEMO_URL, WA_URL } from '@/components/apple/Bits';
+import { CustomerApp, ManagerApp } from '@/components/apple/AppSections';
 import Compare from '@/components/apple/Compare';
 import { EcosystemBeams } from '@/components/apple/EcosystemBeams';
 import { Faq, type QA } from '@/components/apple/Faq';
@@ -13,7 +14,7 @@ import { SpatialReveal } from '@/components/apple/SpatialStage';
 const faqs: QA[] = [
   {
     q: 'How much does it cost?',
-    a: '₦50,000 a month per branch. Every feature included, with zero commission and no setup fee.',
+    a: 'Restaurants pay from ₦50,000 a month, priced by number of branches. Hotels pay ₦3,000 per room, minimum ₦75,000. Every feature is included, with zero commission and no setup fee.',
   },
   {
     q: 'How long is setup?',
@@ -42,6 +43,8 @@ export default function HomePage() {
       {/* Band 2 (Pale): Interactive 3D Station Explorer with Real Screenshots */}
       <ProductExplorer3D />
 
+      <ManagerApp />
+
       {/* Band 3 (White): Interactive 3D Payment Gate Flow */}
       <section className="tile pb" aria-labelledby="gate-h">
         <SpatialReveal>
@@ -55,6 +58,8 @@ export default function HomePage() {
 
       {/* Band 4 (Pale): Restaurants, Bars, Hotels & Key Product Truths */}
       <HospitalityPillars />
+
+      <CustomerApp />
 
       {/* Band 5 (White): Honest Comparison Table */}
       <Compare />

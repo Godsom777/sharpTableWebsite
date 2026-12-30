@@ -166,7 +166,7 @@ export function SaasHero() {
         </div>
 
         <p className="points">
-          <span>₦50,000/mo per branch</span>
+          <span>From ₦50,000/month</span>
           <span aria-hidden="true">·</span>
           <span>0% commission</span>
           <span aria-hidden="true">·</span>
@@ -327,7 +327,7 @@ export function HospitalityPillars() {
           <div className="saas-metrics" aria-label="Key product truths">
             <div>
               <strong>₦50,000</strong>
-              <span>per branch / month</span>
+              <span>starting price / month</span>
             </div>
             <div>
               <strong>0%</strong>

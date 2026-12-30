@@ -48,7 +48,7 @@ export default function PricingPage() {
             <IncludedList />
           </div>
           <p className="muted" style={{ marginTop: 28, fontSize: 15 }}>
-            Coming soon: listing in the SharpTable customer app.
+            Get listed in the SharpTable customer app, now on Google Play.
           </p>
         </SpatialReveal>
       </section>

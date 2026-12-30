@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { PLAY_CUSTOMER, PLAY_MANAGER } from './Bits';
 import { LegalModal, useLegalModal } from '@/components/LegalModal';
 
 const SOCIALS = [
@@ -97,6 +98,15 @@ export function Foot() {
               <b>Partners</b>
               <Link href="/partnership">Programme</Link>
               <Link href="/partnership/apply">Apply</Link>
+            </div>
+            <div>
+              <b>Get the apps</b>
+              <a href={PLAY_MANAGER} target="_blank" rel="noopener noreferrer">
+                Manager app
+              </a>
+              <a href={PLAY_CUSTOMER} target="_blank" rel="noopener noreferrer">
+                Customer app
+              </a>
             </div>
           </div>
         </div>
