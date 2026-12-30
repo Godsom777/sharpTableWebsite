@@ -4768,3 +4768,73 @@ body:has(.ap) {
     grid-template-columns: repeat(5, 1fr);
   }
 }
+
+/* Venue strip, team and company line */
+.ap .venue-row,
+.ap .people {
+  list-style: none;
+  padding: 0 20px;
+  max-width: 920px;
+  margin: 32px auto 0;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, 1fr);
+}
+.ap .venue-row li,
+.ap .people li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 24px 16px;
+  border: 1px solid rgba(12, 26, 51, 0.1);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--ink);
+}
+.ap .venue-row span,
+.ap .venue-row img,
+.ap .people span,
+.ap .people img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  object-fit: cover;
+  background: #eef4fc;
+  font-size: 13px;
+}
+.ap .people span,
+.ap .people img {
+  width: 96px;
+  height: 96px;
+}
+.ap .venue-quote {
+  max-width: 640px;
+  margin: 36px auto 0;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--ink);
+}
+.ap .venue-quote blockquote {
+  margin: 0 0 10px;
+  font-size: 21px;
+}
+.ap .ft-company {
+  margin: 0 0 20px;
+  font-size: 13px;
+}
+@media (min-width: 820px) {
+  .ap .venue-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .ap .people {
+    max-width: 640px;
+  }
+}
+
+.ap .about-head .sub {
+  margin: 18px auto 0;
+}

@@ -5,6 +5,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Placeholder company details render on previews and local builds only.
+  env: { SHOW_SAMPLES: process.env.VERCEL_ENV === 'production' ? '' : '1' },
   outputFileTracingRoot: __dirname,
   // Preserve existing image domains if needed
   images: {

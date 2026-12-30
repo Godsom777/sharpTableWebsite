@@ -1,7 +1,12 @@
 import { MetadataRoute } from 'next'
+import { SHOW } from '@/lib/trust'
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const about: MetadataRoute.Sitemap = SHOW.about
+    ? [{ url: 'https://sharptable.com.ng/about', lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 }]
+    : []
   return [
+    ...about,
     {
       url: 'https://sharptable.com.ng',
       lastModified: new Date(),

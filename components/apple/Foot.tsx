@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { COMPANY, SHOW } from '@/lib/trust';
 import { PLAY_CUSTOMER, PLAY_MANAGER } from './Bits';
 import { LegalModal, useLegalModal } from '@/components/LegalModal';
 
@@ -91,6 +92,7 @@ export function Foot() {
             </div>
             <div>
               <b>Help</b>
+              {SHOW.about && <Link href="/about">About</Link>}
               <Link href="/faq">FAQ</Link>
               <a href="mailto:info@sharptable.com.ng">Contact</a>
             </div>
@@ -110,6 +112,12 @@ export function Foot() {
             </div>
           </div>
         </div>
+        {SHOW.company && (
+          <p className="ft-company">
+            {COMPANY.name} · {COMPANY.rc} · {COMPANY.city} ·{' '}
+            <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
+          </p>
+        )}
         <div className="bar">
           <span>Copyright © {new Date().getFullYear()} SharpTable. sharptable.com.ng</span>
           <span>

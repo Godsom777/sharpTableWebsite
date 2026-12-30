@@ -9,6 +9,7 @@ import {
   ProductExplorer3D,
   SaasHero,
 } from '@/components/apple/SaasHome';
+import { Venues } from '@/components/apple/Venues';
 import { SpatialReveal } from '@/components/apple/SpatialStage';
 
 const faqs: QA[] = [
@@ -39,6 +40,8 @@ export default function HomePage() {
     <div className="home">
       {/* Band 1 (White): Apple-clean SaaS Hero + 3D Scroll-Unfolding Real Lockup */}
       <SaasHero />
+
+      <Venues />
 
       {/* Band 2 (Pale): Interactive 3D Station Explorer with Real Screenshots */}
       <ProductExplorer3D />
