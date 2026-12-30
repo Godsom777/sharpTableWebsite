@@ -58,7 +58,7 @@ export function ManagerApp() {
       points={['Live sales and orders', 'Tables and rooms at a glance', 'Recent activity as it happens']}
       note="SharpTable Manager is for businesses on SharpTable."
       href={PLAY_MANAGER}
-      shot={{ src: '/app-shots/manager-home.webp', alt: 'SharpTable Manager app home screen with sales, tables and rooms', width: 397, height: 1220 }}
+      shot={{ src: '/app-shots/manager-home.webp', alt: 'SharpTable Manager app home screen with sales, tables, rooms and stock alerts', width: 887, height: 1774 }}
     />
   );
 }
