@@ -4769,8 +4769,7 @@ body:has(.ap) {
   }
 }
 
-/* Venue strip, team and company line */
-.ap .venue-row,
+/* Team and company line */
 .ap .people {
   list-style: none;
   padding: 0 20px;
@@ -4780,7 +4779,6 @@ body:has(.ap) {
   gap: 16px;
   grid-template-columns: repeat(2, 1fr);
 }
-.ap .venue-row li,
 .ap .people li {
   display: flex;
   flex-direction: column;
@@ -4793,8 +4791,6 @@ body:has(.ap) {
   background: #fff;
   color: var(--ink);
 }
-.ap .venue-row span,
-.ap .venue-row img,
 .ap .people span,
 .ap .people img {
   width: 56px;
@@ -4811,25 +4807,11 @@ body:has(.ap) {
   width: 96px;
   height: 96px;
 }
-.ap .venue-quote {
-  max-width: 640px;
-  margin: 36px auto 0;
-  padding: 0 20px;
-  text-align: center;
-  color: var(--ink);
-}
-.ap .venue-quote blockquote {
-  margin: 0 0 10px;
-  font-size: 21px;
-}
 .ap .ft-company {
   margin: 0 0 20px;
   font-size: 13px;
 }
 @media (min-width: 820px) {
-  .ap .venue-row {
-    grid-template-columns: repeat(4, 1fr);
-  }
   .ap .people {
     max-width: 640px;
   }
@@ -4837,4 +4819,114 @@ body:has(.ap) {
 
 .ap .about-head .sub {
   margin: 18px auto 0;
+}
+
+/* Venue logo strip */
+.ap .logo-strip {
+  overflow: hidden;
+  padding: 22px 0;
+  background: #fff;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.ap .logo-strip ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  width: max-content;
+  animation: logo-scroll 30s linear infinite;
+}
+.ap .logo-strip li {
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+}
+.ap .logo-strip img {
+  height: 28px;
+  width: auto;
+  max-width: 110px;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.7;
+}
+.ap .logo-strip span {
+  height: 28px;
+  padding: 0 14px;
+  border: 1px dashed rgba(12, 26, 51, 0.3);
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  color: rgba(12, 26, 51, 0.5);
+}
+@keyframes logo-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap .logo-strip ul {
+    animation: none;
+    width: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .ap .logo-strip li.copy {
+    display: none;
+  }
+}
+
+/* Testimonials */
+.ap .quotes {
+  display: grid;
+  max-width: 640px;
+  margin: 32px auto 0;
+  padding: 0 20px;
+}
+.ap .quotes figure {
+  grid-area: 1 / 1;
+  margin: 0;
+  padding: 36px 28px;
+  border: 1px solid rgba(12, 26, 51, 0.1);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: var(--shadow-card-hover);
+  text-align: center;
+  color: var(--ink);
+  opacity: 0;
+  transform: translateX(24px);
+  visibility: hidden;
+  transition: opacity 0.5s, transform 0.5s, visibility 0.5s;
+}
+.ap .quotes figure.on {
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+}
+.ap .quotes blockquote {
+  margin: 0 0 20px;
+  font-size: 21px;
+  line-height: 1.45;
+}
+.ap .quotes figcaption span {
+  display: block;
+  font-size: 14px;
+  opacity: 0.7;
+}
+.ap .quote-dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+.ap .quote-dots button {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  background: radial-gradient(circle, rgba(12, 26, 51, 0.2) 4px, transparent 5px);
+}
+.ap .quote-dots button[aria-current='true'] {
+  background: radial-gradient(circle, var(--navy) 4px, transparent 5px);
 }

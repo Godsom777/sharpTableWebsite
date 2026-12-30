@@ -9,6 +9,7 @@ import {
   ProductExplorer3D,
   SaasHero,
 } from '@/components/apple/SaasHome';
+import { Testimonials } from '@/components/apple/Testimonials';
 import { Venues } from '@/components/apple/Venues';
 import { SpatialReveal } from '@/components/apple/SpatialStage';
 
@@ -61,6 +62,8 @@ export default function HomePage() {
 
       {/* Band 4 (Pale): Restaurants, Bars, Hotels & Key Product Truths */}
       <HospitalityPillars />
+
+      <Testimonials />
 
       <CustomerApp />
 
